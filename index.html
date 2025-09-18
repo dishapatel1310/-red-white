@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Animation</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+  <nav>
+    <div class="nav-main">
+      <div class="nav-select">
+        <select class="nav-select1">
+          <option selected>Selected City:Surat</option>
+          <option>Ahemdabad</option>
+          <option>Rajkot</option>
+          <option>Amreli</option>
+          <option>Navasari</option>
+          <option>Vidyanagar</option>
+          <option>Bhavanagar</option>
+          <option>Gandhinagar</option>
+          <option>Bharuch</option>
+        </select>
+
+        <select class="nav-select2">
+          <option>Select Language</option>
+          <option>Aari</option>
+          <option>Abanyom</option>
+          <option>Abaza</option>
+          <option>Abkhaz</option>
+          <option>Abui</option>
+          <option>Belarusian</option>
+          <option>Bashkir</option>
+          <option>Bambara</option>
+          <option>Balochi</option>
+          <option>Bemba</option>
+          <option>Cantonese</option>
+          <option>Catalan</option>
+          <option>Cebuano</option>
+          <option>Chechen</option>
+          <option>Cherokee</option>
+          <option>Danish</option>
+          <option>Dari</option>
+          <option>Dutch</option>
+          <option>Dzongkha</option>
+          <option>Dinka</option>
+          <option>English</option>
+          <option>Estonian</option>
+          <option>Ewe</option>
+          <option>Esperanto</option>
+          <option>Efik</option>
+          <option>French</option>
+          <option>Finnish</option>
+          <option>Fula</option>
+          <option>Faroese</option>
+          <option>Fijian</option>
+          <option>German</option>
+          <option>Greek</option>
+          <option>Georgian</option>
+          <option>Gujarati</option>
+          <option>Gilbertese</option>
+          <option>Hindi</option>
+          <option>Hebrew</option>
+          <option>Haitian Creole</option>
+          <option>Hausa</option>
+          <option>Hmong</option>
+          <option>Italian</option>
+          <option>Igbo</option>
+          <option>Indonesian</option>
+          <option>Inuktitut</option>
+          <option>Ilocano</option>
+          <option>Japanese</option>
+          <option>Javanese</option>
+          <option>Judeo-Spanish</option>
+          <option>Jingpho</option>
+          <option>Jèrriais</option>
+          <option>Korean</option>
+          <option>Kannada</option>
+          <option>Kazakh</option>
+          <option>Kurdish</option>
+          <option>Kinyarwanda</option>
+          <option>Latin</option>
+          <option>Lao</option>
+          <option>Lithuanian</option>
+          <option>Luganda</option>
+          <option>Lombard</option>
+          <option>Mandarin</option>
+          <option>Marathi</option>
+          <option>Malay</option>
+          <option>Maori</option>
+          <option>Malagasy</option>
+          <option>Nepali</option>
+          <option>Norwegian</option>
+          <option>Navajo</option>
+          <option>Ndebele</option>
+          <option>Nigerian Pidgin</option>
+          <option>Oromo</option>
+          <option>Ojibwe</option>
+          <option>Occitan</option>
+          <option>Odia</option>
+          <option>Ossetian</option>
+          <option>Polish</option>
+          <option>Pashto</option>
+          <option>Punjabi</option>
+          <option>Persian</option>
+          <option>Portuguese</option>
+          <option>Quechua</option>
+          <option>Q'eqchi'</option>
+          <option>Quiché</option>
+          <option>Quinault</option>
+          <option>Quenya</option>
+          <option>Russian</option>
+          <option>Romanian</option>
+          <option>Rundi</option>
+          <option>Romani</option>
+          <option>Rapa Nui</option>
+          <option>Spanish</option>
+          <option>Swahili</option>
+          <option>Serbian</option>
+          <option>Sindhi</option>
+          <option>Sundanese</option>
+          <option>Tamil</option>
+          <option>Turkish</option>
+          <option>Telugu</option>
+          <option>Tigrinya</option>
+          <option>Tahitian</option>
+          <option>Ukrainian</option>
+          <option>Urdu</option>
+          <option>Uyghur</option>
+          <option>Uzbek</option>
+          <option>Umbundu</option>
+          <option>Vietnamese</option>
+          <option>Venda</option>
+          <option>Votic</option>
+          <option>Volapük</option>
+          <option>Vlax Romani</option>
+          <option>Welsh</option>
+          <option>Wolof</option>
+          <option>Waray</option>
+          <option>Warlpiri</option>
+          <option>Western Frisian</option>
+          <option>Xhosa</option>
+          <option>Xiang</option>
+          <option>Xerénte</option>
+          <option>Xinca</option>
+          <option>Xakriabá</option>
+          <option>Yoruba</option>
+          <option>Yiddish</option>
+          <option>Yakut</option>
+          <option>Yucatec Maya</option>
+          <option>Yamato</option>
+          <option>Zulu</option>
+          <option>Zapotec</option>
+          <option>Zarma</option>
+          <option>Zaza</option>
+          <option>Zeelandic</option>
+          <option>Zhuang</option>
+          <option>Zoque</option>
+          <option>Zigula</option>
+          <option>Zamboanga Chavacano</option>
+          <option>Zan Gula</option>
+        </select>
+      </div>
+
+      <div class="nav-marquee">
+        <marquee>
+          <i class="fa-solid fa-phone"></i><span>RW1(A K Road) : +91 79847 11520</span>
+          <i class="fa-solid fa-phone"></i><span>RW2(A K Road) : +91 79847 11520</span>
+          <i class="fa-solid fa-phone"></i><span>RW3(A K Road) : +91 79847 11520</span>
+          <i class="fa-solid fa-phone"></i><span>RW4(A K Road) : +91 79847 11520</span>
+          <i class="fa-solid fa-phone"></i><span>RW5(A K Road) : +91 79847 11520</span>
+          <i class="fa-solid fa-phone"></i><span>RW6(A K Road) : +91 79847 11520</span>
+          <i class="fa-solid fa-phone"></i><span>RW7(A K Road) : +91 79847 11520</span>
+        </marquee>
+      </div>
+    </div>
+  </nav>
+
+  <nav>
+    <div class="navbar">
+      <div class="nav2-logo">
+        <img src="/img/rnw-logo.png" height="50px" width="200px" />
+      </div>
+      <div class="nav2-left">
+        <ul class="nav-links">
+          <li><a href="#" class="navbar-link">Home</a></li>
+
+          <li class="dropdown">
+            <a href="#" class="navbar-link">STD 10th & 12th</a><i class="fa-solid fa-angle-down"></i>
+            <div class="dropdown-menu2">
+              <div class="column">
+                <a href="#">ITA-CS+</a>
+                <a href="#">Animation & VFX 2 Year</a>
+                <a href="#">Business Adminstration Commerce</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="#" class="navbar-link">Career Courses</a><i class="fa-solid fa-angle-down"></i>
+            <div class="dropdown-menu">
+              <div class="column">
+                <h4>Designing</h4>
+                <a href="#">Master in Graphic Design</a>
+                <a href="#">Master in UI/UX & Graphic Design</a>
+                <a href="#">UI/UX Design course</a>
+                <a href="#">Master in Game Design</a>
+                <hr />
+                <h4>Visualization</h4>
+                <a href="#">Master in Animation</a>
+                <a href="#">Animation & VFX 2 year</a>
+              </div>
+              <div class="column">
+                <h4>Coding & Programming</h4>
+                <a href="#">Master in Web Designing</a>
+                <a href="#">Master in Front End Developing</a>
+                <a href="#">Master in Web Development</a>
+                <a href="#">Full Stack Development</a>
+                <a href="#">Master in Android Development</a>
+                <a href="#">Master in iOS Development</a>
+                <a href="#">Master in Game Development</a>
+                <a href="#">Master in Flutter</a>
+                <a href="#">Advance in Python</a>
+                <a href="#">Cyber Security</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="#" class="navbar-link">Courses</a><i class="fa-solid fa-angle-down"></i>
+            <div class="dropdown-menu1">
+              <div class="column">
+                <h4>Programming</h4>
+                <a href="#">Java</a>
+                <a href="#">Android</a>
+                <a href="#">iOS</a>
+                <a href="#">React Native</a>
+                <a href="#">React.JS</a>
+                <a href="#">Node.ja</a>
+                <a href="#">PHP</a>
+                <a href="#">Unity C# Script</a>
+                <a href="#">Angular JS</a>
+                <a href="#">Laravel</a>
+                <a href="#">Pyhton</a>
+              </div>
+              <div class="column">
+                <h4>Graphic Design</h4>
+                <a href="#">Photoshop</a>
+                <a href="#">Illustrator</a>
+                <a href="#">Figma</a>
+                <a href="#">Corel Draw</a>
+                <a href="#">After Effects</a>
+                <a href="#">Poster Designing</a>
+                <hr />
+                <h4>Video Editing</h4>
+                <a href="#">Video Editing</a>
+                <a href="#">Davinci Resolve Courese</a>
+              </div>
+              <div class="column">
+                <h4>Short Term</h4>
+                <a href="#">Microsoft Office</a>
+                <a href="#">Full Stack Development</a>
+                <a href="#">Bootcamp</a>
+                <a href="#">Data Analysis</a>
+                <a href="#">Autodesk Autocad course</a>
+                <a href="#">Digital Marketing</a>
+                <a href="#">Visual Effects Course</a>
+                <hr />
+                <h4>Frontend Coding</h4>
+                <a href="#">Bootstrap</a>
+                <a href="#">HTML5 CSS3</a>
+              </div>
+              <div class="column">
+                <h4>Project training</h4>
+                <a href="#">PHP</a>
+                <a href="#">Android Training</a>
+                <a href="#">iOS</a>
+                <a href="#">Java</a>
+                <a href="#">Flutter</a>
+                <a href="#">Python</a>
+                <hr />
+                <h4>Foundation Courses</h4>
+                <a href="#">CCC</a>
+                <a href="#">C & C++</a>
+                <a href="#">Software Development Foundation</a>
+              </div>
+              <div class="column">
+                <h4>Corporate Training</h4>
+                <a href="#">Public Speaking Course</a>
+                <a href="#">Entrepreneurship Bootcamp</a>
+                <hr />
+                <h4>Next-GEN technologies</h4>
+                <a href="#">Data Science & AI-ML Python</a>
+                <a href="#">AR-VR</a>
+                <hr />
+                <h4>Accounting</h4>
+                <a href="#">Diploma in Practical Accounting & Taxation</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="#" class="navbar-link">About Us</a><i class="fa-solid fa-angle-down"></i>
+            <div class="dropdown-menu3">
+              <div class="column">
+                <a href="#">Group of Institute</a>
+                <a href="#">Career with us</a>
+                <a href="#">Affilation/Authorition</a>
+                <a href="#">Press Notes</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="dropdown">
+            <a href="#" class="navbar-link">Student Corner</a><i class="fa-solid fa-angle-down"></i>
+            <div class="dropdown-menu4">
+              <div class="column">
+                <h4>Apply Job</h4>
+                <a href="#">Placement</a>
+                <a href="#">Company Visit</a>
+                <a href="#">Expert Session</a>
+                <a href="#">Placement Drive</a>
+                <a href="#">Grievence</a>
+                <a href="#">Why i choose RNW</a>
+                <a href="#">Placement Partners</a>
+                <a href="#">Student Works</a>
+              </div>
+            </div>
+          </li>
+
+          <li><a href="#" class="navbar-link">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- IMG SECTION  -->
+
+  <section>
+    <div class="main-section"></div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+
+  <section>
+    <div class="about-main">
+      <div class="about-box">
+        <!-- <div class="container"> -->
+        <div class="about-left">
+          <img src="img/about-anm.png" height="400px" width="300px">
+        </div>
+        <div class="about-right">
+          <H1 CLASS="about">
+            About 2 Year Animation Courese
+          </H1>
+
+          <p class="para">The Indian Animation Industry encompasses traditional 2D animation, 3D animation, and visual
+            effects for
+            feature films. Animated feature-length films returned the highest gross margins (around 52%) of all film
+            genres between 2004 and 2013. Animation as an art and industry continues to thrive as of the early 2020s.
+            Today, the biggest Hollywood companies are Disney and Comcast. Together, they own or control something like
+            90% of all feature animation created in North America. When Disney or Pixar makes a movie, the production
+            budget will be US$200+ million, and the studio does not expect to recoup the investment from the box office.
+          </p>
+
+          <button class="btn1">Course Duration <b style="color: black;">2 Year</b></button>
+          <button class="btn2">Daily Time <b style="color: black;">2 Hours</b></button>
+
+          <h2 class="course">Included In This Course</h2>
+
+          <div class="break">
+            <i class="fa-solid fa-check"></i>
+            <p>Job Support</p>
+          </div>
+          <div class="break">
+            <i class="fa-solid fa-check"></i>
+            <p> Rich Learning Content</p>
+          </div>
+
+          <div class="break">
+            <i class="fa-solid fa-check"></i>
+            <p>Taught by Experienced Prof.</p>
+          </div>
+
+          <div class="break">
+            <i class="fa-solid fa-check"></i>
+            <p> Industry Oriented Projects</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!--    -->
+  <section>
+    <div class="datasection">
+      <div class="data">
+        <h2 class="hd2">Included Subjects in 2-Year Animation Course</h2>
+
+      </div>
+      <div class="type1">
+        <div class="bx1">
+
+
+          <div class="main-box">
+            <div>
+              <h2>Graphic</h2>
+
+              <p>Graphic design is a profession, applied art, and academic discipline whose activity consists in
+                projecting visual communications intended to transmit specific messages to social groups with
+                specific
+                bjectives.</p>
+            </div>
+            <div>
+              <img src="/img/box1.png">
+            </div>
+          </div>
+
+        </div>
+
+        <div class="bx2">
+
+
+          <div class="main-box">
+            <div>
+              <h2>2D Animation</h2>
+
+              <p>2D animation is the art of creating movement in a two-dimensional space. This includes
+                characters, creatures, FX, and backgrounds. The illusion of movement is created when individual
+                drawings are sequenced together over time.</p>
+            </div>
+
+            <img src="/img/box2.png">
+          </div>
+        </div>
+      </div>`
+    </div>
+    </div>
+
+
+    <div class="type1">
+      <div class="bx3">
+
+
+        <div class="main-box">
+          <div>
+            <h2>3D Animation Advanced</h2>
+
+            <p>Advanced 3D Animation & 3D Modelling is a full-time, two-year Centre for Entertainment Arts (CEA) program
+              focused on 3D Animation and 3D Modelling and its various departmental specializations, such as 3D
+              animation (character and creature), rigging, 3D Modeling & Sculpting,, and texturing/surfacing.</p>
+          </div>
+          <div>
+            <img src="/img/box3.png">
+          </div>
+        </div>
+
+      </div>
+
+      <div class="bx4">
+
+
+        <div class="main-box">
+          <div>
+            <h2>3D FX & VFX</h2>
+
+            <p>VFX involves the integration of live-action footage (which may include in-camera special effects) and
+              generated imagery (digital or optics, animals or creatures) which look realistic but would be dangerous,
+              expensive, impractical, time-consuming, or impossible to capture on film.</p>
+          </div>
+
+          <img src="/img/box4.png">
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section>
+    <div class="bluebuke">
+      <div class="type-left">
+        <img src="/img/animation-bg-6.png" height="300px" width="400px">
+      </div>
+      <div class="type-right">
+        <h3>Learn From the Industry Experts</h3>
+      <button class="cartoon-button">Apply For The Graphics</button>
+      </div>
+    </div>
+  </section>
+  <section>
+
+    <div class="videocard">
+      <div class="left">
+        <iframe src="/video/video1.mp4" height="300px" width="500px"></iframe>
+      </div>
+
+      <div class="right">
+        <h1>Graphics</h1>
+        <ul>
+          <li> Understand Concepts of Graphics & illustration</li>
+          <li>2D Graphics Design</li>
+          <li>Digital illustration</li>
+          <li>Product Design</li>
+          <li>Product Packaging Design</li>
+          <li>Digital Painting </li>
+          <li> Photo Manipulation</li>
+          <li>Design graphics Profile</li>
+          <li> Software – Adobe Photoshop CC, Adobe Illustrator CC, Drawing</li>
+        </ul>
+        <button class="cartoon-button">Apply For The Graphics</button>
+      </div>
+
+
+
+  </section>
+  <SECTION>
+    <div class="videocard">
+
+      <div class="right">
+        <h1>2D Animation</h1>
+        <ul>
+          <li>Cinematography</li>
+          <li>Title Making</li>
+          <li>Promo video</li>
+          <li>Rendering with the final output</li>
+          <li>Motion Graphics</li>
+          <li>Intro of Element 3D </li>
+          <li> Audio & Video Editing</li>
+          <li>Creating Short Film</li>
+          <li>Making work Showreels with Online Platforms (Art Station, Behance, Dribbble, etc.)</li>
+          <li>Software – Adobe Animate CC, Adobe Audition CC, Adobe Premiere CC, Adobe After effect CC, Element 3D
+          </li>
+        </ul>
+        <button class="cartoon-button">Apply For The 2D Animation</button>
+      </div>
+      <div class="left">
+        <iframe src="/video/video2.mp4" height="300px" width="500px"></iframe>
+      </div>
+
+  </SECTION>
+  <section>
+    <div class="videocard">
+      <div class="left">
+        <iframe src="/video/video3.mp4" height="300px" width="500px" loop="mute"></iframe>
+      </div>
+
+
+      <div class="right">
+        <h1>3D Animation Advanced</h1>
+        <ul>
+
+          <li>Introduction to animation and history</li>
+          <li>3D Modeling</li>
+          <li>Hard surface Modelingt</li>
+          <li>Digital 3D Animation (Maya)</li>
+          <li>3D Character Design (Maya) </li>
+          <li> Rigging and Animation (Maya)</li>
+          <li>3D Title Animation</li>
+          <li>Shading & Texturing (Maya)</li>
+          <li>Rendering (Arnold Render)</li>
+          <li>Introduction to Z-brush</li>
+          <li>Short animation Film making</li>
+          <li>3D Sculpting</li>
+          <li>Making a 3D Animation Short film</li>
+          <li>Software - Autodesk Maya, Z-Brush, Arnold Render</li>
+
+        </ul>
+        <button class="cartoon-button">Apply For The 3D Animation Advanced</button>
+      </div>
+
+  </section>
+  <section>
+    <div class="videocard">
+      <div class="right">
+        <h1>3D FX & VFX</h1>
+        <ul>
+          <li>Introduction to Nuke</li>
+          <li>Rotoscopy</li>
+          <li>Wire removal</li>
+          <li>Cleanup</li>
+          <li>Camera Tracking </li>
+          <li> Compositing</li>
+          <li>Color Correction</li>
+          <li>Green/ Blue Screen</li>
+          <li>Making a Short film using Special effects </li>
+          <li>Software - Nuke</li>
+        </ul>
+        <button class="cartoon-button">Apply For The 3D FX & VFX</button>
+      </div>
+      <div class="left">
+        <iframe src="/video/animation-4.mp4" height="300px" width="500px"></iframe>
+      </div>
+    </div>
+  </section>
+  <SECTION>
+
+
+
+
+    <div class="container my-5">
+
+      <!-- Student Work Section -->
+      <h4 class="text-center fw-bold mb-4">Our Student Work</h4>
+      <div class="row student-work g-4 justify-content-center">
+        <div class="col-md-4">
+       <iframe src="/video/A1.mp4" height="200px" width="400px"></iframe>
+        </div>
+        <div class="col-md-4">
+          <iframe src="/video/A2 - Copy.mp4" height="200px" width="400px"></iframe>
+        </div>
+        <div class="col-md-4">
+         <iframe src="/video/A3.mp4" height="200px" width="400px"></iframe>
+        </div>
+      </div>
+
+      <!-- FAQ Section -->
+      <section class="faq-section mt-5 bg-light rounded p-4">
+        <!-- <iframe src="video/A1.mp4"></iframe> -->
+        <small>FAQ</small>
+        <h3>If you don't see an answer to your question, Fill out the contact form.</h3>
+
+        <div class="accordion" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingOne">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                What will you learn in the 2 Years of Animation Course?
+              </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+              data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                You will learn 2D & 3D animation, VFX, character design, storyboarding, and industry tools.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingTwo">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                Career options after Animation & VFX course?
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+              data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                Options include Animator, VFX artist, storyboard artist, game designer, and film production roles.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="headingThree">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                Why is this an ideal Program?
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+              data-bs-parent="#faqAccordion">
+              <div class="accordion-body">
+                This program combines practical skills with real-world projects and industry expert guidance.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- <button class="btn btn-query mt-4">Ask Your Query To Our Career Counseling Expert</button> -->
+          <button class="cartoon-button">Ask Your Query To Our Career Counseling Expert</button>
+
+      </section>
+
+    </div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="row text-start">
+      <div class="col-md-3">
+        <h6>CONTACT US</h6>
+        <ul>
+          <li>Our Branches
+            <ul>
+              <li><a href="#">A K Road</a></li>
+              <li><a href="#">Yogi Chowk</a></li>
+              <li><a href="#">Sarthana</a></li>
+              <li><a href="#">Mota Varachha</a></li>
+              <li><a href="#">Ved Road</a></li>
+              <li><a href="#">Adajan</a></li>
+              <li><a href="#">Dindoli</a></li>
+              <li><a href="#">Vesu</a></li>
+            </ul>
+          </li>
+          <li><span class="icon">📞</span> +91 7878 444 333</li>
+          <li><span class="icon">📱</span> Franchise Information</li>
+          <li><span class="icon">✉️</span> info@rnwmultimedia.edu.in</li>
+        </ul>
+        <div class="social-icons mt-3">
+          <a href="#" title="Facebook" aria-label="Facebook">f</a>
+          <a href="#" title="X" aria-label="X">x</a>
+          <a href="#" title="YouTube" aria-label="YouTube">▶</a>
+          <a href="#" title="Instagram" aria-label="Instagram">📸</a>
+          <a href="#" title="LinkedIn" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <h6>TRENDING COURSE</h6>
+        <ul>
+          <li><a href="#">PHP</a></li>
+               <li><a href="#">Project Training Surat</a></li>
+          <li><a href="#">Android Training Course</a></li>
+          <li><a href="#">Web Designing Training Course</a></li>
+          <li><a href="#">Full Stack Development Course</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6>IMPORTANT PAGES</h6>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Events</a></li>
+          <li><a href="#">Approval</a></li>
+          <li><a href="#">Students T&C</a></li>
+          <li><a href="#">Sitemap</a></li>
+          <li><a href="#">Cities Sitemap</a></li>
+          <li><a href="#">Student Login</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3">
+        <h6>BE RECRUITER</h6>
+        <ul>
+          <li><a href="#">Company Login/Register</a></li>
+          <li><a href="#">Company T&C</a></li>
+          <li><a href="#" class="text-muted">Placement Student Login</a></li>
+          <li><a href="#" class="text-muted">Placement Student T&C</a></li>
+          <li><span class="icon">📞</span> +91 93313 13196</li>
+          <li><span class="icon">✉️</span> placement@rnwmultimedia.edu.in</li>
+        </ul>
+        <!-- <div class="mt-3 d-flex gap-2">
+           Placeholder icons, replace with actual logos or images -->
+          <!-- <img src="" alt=/>
+          <img src="" alt="Logo2" />
+          <img src="" alt="Logo3" />
+          <img src="" alt="Logo4" />
+        </div>  -->
+      </div>
+    </div>
+
+    <div class="footer-bottom mt-4">
+      &copy; Copyright 2025. Red & White Education PVT LTD. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
+</body>
+
+</html>
